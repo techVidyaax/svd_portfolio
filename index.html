@@ -211,7 +211,7 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEa
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)});
 document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,d=+(e.dataset.d||0);if(R){e.textContent=n.toFixed(d);return}let t=0;(function f(){t+=.025;e.textContent=(n*Math.min(1,1-Math.pow(1-t,3))).toFixed(d);if(t<1)requestAnimationFrame(f)})()});
-const W=["AI enthusiast","Hackathon team lead","Research presenter"],r=document.getElementById('role');let i=0,k=0,d=0;
+const W=["AI enthusiast","Full stack developer","Building with ML models"],r=document.getElementById('role');let i=0,k=0,d=0;
 function ty(){const s=W[i];k+=d?-1:1;r.textContent=s.slice(0,k);if(!d&&k==s.length){d=1;return setTimeout(ty,1400)}if(d&&!k){d=0;i=(i+1)%W.length}setTimeout(ty,d?30:70)}R?r.textContent=W[0]:ty();
 const tl=document.getElementById('tl');function sc(){const b=tl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.6-b.top)/b.height));tl.style.setProperty('--p',p)}addEventListener('scroll',sc,{passive:true});sc();
 document.getElementById('yr').textContent=new Date().getFullYear();
