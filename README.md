@@ -2,7 +2,7 @@
 
 My personal portfolio, showcasing my experience, projects, research and skills.
 
-🔗 **Live site:** https://techvidyaax.github.io/portfolio/
+🔗 **Live site:** https://techvidyaax.github.io/svd_portfolio/
 
 **Built with:** HTML, CSS and JavaScript
 
